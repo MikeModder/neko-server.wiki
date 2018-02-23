@@ -1,6 +1,6 @@
 # How do I connect to the server?
-### Connecting to a public server:
 **NOTE:** While the proxy is active, the device will _not_ be able to access any other `http` page. To resume normal browsing, simply disable/unset the proxy.
+### Connecting to a public server:
 If you want to connect to the public instance, you can! Set a proxy on your device with the host `vps.unsafe.men` and the port `8092`. If you don't know how to set a proxy, Google `how to set a proxy on <device name/device os>`.
 
 ### Self host:
@@ -8,6 +8,8 @@ Set a proxy connection on your device witht the host as the host you used to con
 
 # How do I use this?
 Once you've set the proxy, open a browser on your device and navigate to `hpmobile.jp`. This will bring up a simple page with some fields for fish amount, date, and password. Fill in the amount of fish you want, the date sent by the server (usually setting it ahead one day works fine), and the password to use. When you've configured everything, click the submit button. If you get a success message, you can now open the game. Once in the game, enter the password like normal.
+
+# Some important notes
 
 **NOTE:** The settings you choose on the "control panel" _are_ saved on the server. However, they are automatically deleted after 5 minutes, or if the server restarts.
 
