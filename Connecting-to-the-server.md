@@ -1,5 +1,5 @@
 # How do I connect to the server?
-### Connecting to a public server
+### Connecting to a public server:
 If you want to connect to the public instance, you can! Set a proxy on your device with the host `vps.unsafe.men` and the port `8092`. If you don't know how to set a proxy, Google `how to set a proxy on <device name/device os>`.
 
 ### Self host:
