@@ -1,7 +1,7 @@
 # How do I connect to the server?
 **NOTE:** While the proxy is active, the device will _not_ be able to access any other `http` page. To resume normal browsing, simply disable/unset the proxy.
 ### Connecting to a public server:
-If you want to connect to the public instance, you can! Set a proxy on your device with the host `vps.unsafe.men` and the port `8092`. If you don't know how to set a proxy, Google `how to set a proxy on <device name/device os>`.
+If you want to connect to the public instance, you can! Set a proxy on your device with the host `henry2.ssmt.space` and the port `8092`. If you don't know how to set a proxy, Google `how to set a proxy on <device name/device os>`.
 
 ### Self host:
 Set a proxy connection on your device witht the host as the host you used to configure `neko-server` and the port being `ports.proxy` which is set in the config (default `8092`).
